@@ -27,8 +27,8 @@ The notebooks are saved with their outputs, so you can read them on GitHub witho
 - [CLT, confidence intervals and hypothesis tests](03-probability-and-statistics/03_sampling_clt_confidence_intervals_hypothesis_tests.ipynb): simulations, bootstrap, paired vs unpaired tests
 
 **04 Medical imaging applications**
-- [SVD compression and denoising](04-medical-imaging-applications/01_svd_image_compression_and_denoising.ipynb)
-- [Convolution and edge detection](04-medical-imaging-applications/02_convolution_and_edge_detection.ipynb)
+- [SVD compression and denoising](04-medical-imaging-applications/01_svd_image_compression_and_denoising_brain_mri.ipynb)
+- [Convolution and edge detection](04-medical-imaging-applications/02_convolution_and_edge_detection_chest_xray.ipynb)
 - [Segmentation metrics (Dice, IoU)](04-medical-imaging-applications/03_segmentation_metrics_dice_iou_BUSI.ipynb)
 - [Bayes' theorem, diagnostic tests and ROC](04-medical-imaging-applications/04_bayes_diagnostic_tests_and_roc.ipynb)
 

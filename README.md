@@ -51,7 +51,7 @@ Two small CSV files in `data/` (see [data/README.md](data/README.md)). Everythin
 
 ## How this was made
 
-I put this repository together with help from an AI assistant (Claude) for structuring the notebooks and writing parts of the code and notes, based on my coursework.
+The notebooks here are my own explanations and implementations of the topics; datasets are credited in [`data/README.md`](data/README.md).
 
 ## Licence
 

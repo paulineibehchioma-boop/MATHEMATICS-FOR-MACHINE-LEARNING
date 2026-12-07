@@ -29,10 +29,10 @@ The notebooks are saved with their outputs, so you can read them on GitHub witho
 **04 Medical imaging applications**
 - [SVD compression and denoising](04-medical-imaging-applications/01_svd_image_compression_and_denoising.ipynb)
 - [Convolution and edge detection](04-medical-imaging-applications/02_convolution_and_edge_detection.ipynb)
-- [Segmentation metrics (Dice, IoU)](04-medical-imaging-applications/03_segmentation_metrics_dice_iou.ipynb)
+- [Segmentation metrics (Dice, IoU)](04-medical-imaging-applications/03_segmentation_metrics_dice_iou_BUSI.ipynb)
 - [Bayes' theorem, diagnostic tests and ROC](04-medical-imaging-applications/04_bayes_diagnostic_tests_and_roc.ipynb)
 
-The imaging notebooks use a synthetic test image (a Shepp-Logan phantom), not real patient scans.
+The imaging notebooks uses a real ultrasound data.
 
 ## Running it
 
